@@ -1,6 +1,6 @@
 <img width="240" height="240" alt="2330856E21C9CF593DC5F415DDC8A42534B06A" src="https://github.com/user-attachments/assets/6b1512f6-3dfe-4b2e-a453-09000ad521a1" />
 
-
+肥美的模块
 
 # LG-V50-Direct-Audio
 LG V50 系统级音频优化与原生采样率研究｜System-level audio optimization, native sample rate routing, Qualcomm Audio HAL patching and ESS Quad DAC research for LG V50.
